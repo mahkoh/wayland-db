@@ -27,7 +27,7 @@
 	url = https://github.com/pop-os/cosmic-protocols.git
 [submodule "repos/river"]
 	path = repos/river
-	url = https://codeberg.org/river/river.git
+	url = https://github.com/riverwm/river.git
 [submodule "repos/external"]
 	path = repos/external
 	url = https://github.com/mahkoh/wayland-db-external.git

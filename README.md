@@ -12,7 +12,7 @@ protocols from the following sources:
 - https://github.com/KDE/plasma-wayland-protocols.git
 - https://gitlab.freedesktop.org/wayland/weston.git
 - https://github.com/pop-os/cosmic-protocols.git
-- https://codeberg.org/river/river.git
+- https://github.com/riverwm/river.git
 - https://github.com/mahkoh/wayland-db-external.git
 
 The schema can be found in `schema.sql`. The database file is updated
